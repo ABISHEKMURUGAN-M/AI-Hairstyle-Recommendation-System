@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hair Style Recommendation</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Hair Style Recommendation</h1>
+
+    <h2>Detected Face Shape</h2>
+    <p><strong>{{ face_shape }}</strong></p>
+
+    <hr>
+
+    <h2>Your Uploaded Image</h2>
+
+    <img src="{{ url_for('static', filename='uploads/' + uploaded_image) }}"
+         width="300"
+         alt="Uploaded Image">
+
+    <hr>
+
+    <h2>Recommended Hairstyle</h2>
+
+    <h3>{{ hairstyle.name }}</h3>
+
+    <img src="{{ url_for('static', filename='images/hairstyles/' + hairstyle.image) }}"
+         width="300"
+         alt="Hairstyle">
+
+    <p>{{ hairstyle.description }}</p>
+
+    <hr>
+
+    <h2>Recommended Beard Style</h2>
+
+    <h3>{{ beard.name }}</h3>
+
+    <img src="{{ url_for('static', filename='images/beards/' + beard.image) }}"
+         width="300"
+         alt="Beard">
+
+    <p>{{ beard.description }}</p>
+
+    <hr>
+
+    <a href="/">⬅ Upload Another Image</a>
+
+</div>
+
+</body>
+</html>

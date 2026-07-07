@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleSync AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>StyleSync AI</h1>
+
+        <p>
+            Upload your photo and discover the best hairstyle and beard
+            that suits your face.
+        </p>
+
+       <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+    <input
+        type="file"
+        id="imageUpload"
+        name="image"
+        accept="image/*"
+        hidden
+        required
+    >
+
+    <label for="imageUpload" class="upload-btn">
+        📷 Upload Photo
+    </label>
+
+    <br><br>
+
+    <img id="preview" src="" alt="Preview">
+
+    <br><br>
+
+    <button type="submit" class="analyze-btn">
+        Analyze My Face
+    </button>
+
+</form>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+    </div>
+
+</body>
+</html>
